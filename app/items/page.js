@@ -68,6 +68,7 @@ export default function Items() {
         } catch (error) {
             setError(error);
         } finally {
+            setIsGenerating(false);
             setLoading(false);
         }
     };
